@@ -5,4 +5,4 @@ Right now there are 1000s of new machine learning papers being published every y
 ## Short-Term
 1. Integrate easy exportation for GraphPipe 
 ## Long-Term 
-**Ultimate Goal** - Given a GitHub repository with code and a model export format generate a model that can be served the framework (customizable to size and user/preference regarding import).
+**Ultimate Goal** - Given a GitHub repository with code and a model export format generate a model that can be served the framework (customizable to size and user/preference regarding input format).
