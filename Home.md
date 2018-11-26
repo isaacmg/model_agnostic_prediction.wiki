@@ -1,1 +1,1 @@
-Welcome to the model_agnostic_prediction wiki!
+Welcome to the AIStream Peel-Out wiki!
